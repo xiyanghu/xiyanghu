@@ -1,5 +1,5 @@
 
-### Hi there 👋 I'm [Xiyang HU (胡曦阳 in Chinese)!](https://xiyanghu.github.io/) *<--Check out my website!*
+### Hi there 👋 I'm [Xiyang HU!](https://xiyanghu.github.io/) *<--Check out my website!*
 
 <!--
 **xiyanghu/xiyanghu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
